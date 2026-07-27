@@ -42,7 +42,7 @@ RAPIDAPI_HOST = "internships-api.p.rapidapi.com"
 API_URL = f"https://internships-api.p.rapidapi.com/active-jb-7d"
 
 if not RAPIDAPI_KEY:
-    logger.warning("RAPIDAPI_KEY tidak diset! Pakai environment variable atau .env file")
+    logger.warning("KEY tidak ada!")
 
 
 def classify_intent(user_input):
@@ -122,7 +122,7 @@ def extract_params(user_story):
         "api_query": "...",
         "location": "...",
         "is_remote": false,
-        "reasoning": "Penjelasan rekomendasi posisi dan kenapa cocok dengan profil pengguna. Jika user menyebut industri spesifik, jelaskan bahwa hasil mencakup berbagai industri karena filter spesifik per industri tidak tersedia."
+        "alasan": "Penjelasan rekomendasi posisi dan kenapa cocok dengan profil pengguna. Jika user menyebut industri spesifik, jelaskan bahwa hasil mencakup berbagai industri karena filter spesifik per industri tidak tersedia."
     }}
     """
     try:
@@ -131,8 +131,8 @@ def extract_params(user_story):
             messages=[{"role": "user", "content": prompt}]
         )
         content = response['message']['content'].strip()
-        json_match = re.search(r'\{.*\}', content, re.DOTALL)
-        result = json.loads(json_match.group()) if json_match else json.loads(content)
+        output_json = re.search(r'\{.*\}', content, re.DOTALL)
+        result = json.loads(output_json.group()) if output_json else json.loads(content)
         
         logger.info(f"Extracted params: query='{result.get('api_query')}', "
                     f"location='{result.get('location')}', remote={result.get('is_remote')}")
@@ -145,13 +145,13 @@ def extract_params(user_story):
             "api_query": "Internship",
             "location": None,
             "is_remote": False,
-            "reasoning": "Gagal menganalisis secara mendalam, mencari posisi umum."
+            "alasan": "Gagal menganalisis secara mendalam, mencari posisi umum."
         }
 
 
 
 
-def call_job_api(params):
+def call_api(params):
     is_remote = params.get('is_remote', False)
     if isinstance(is_remote, bool):
         remote_str = "true" if is_remote else "false"
@@ -195,7 +195,7 @@ def call_job_api(params):
 
 
 
-def safe_get_location(job):
+def location_fix(job):
     locations = job.get("locations_derived")
     if isinstance(locations, list) and len(locations) > 0:
         return locations[0]
@@ -226,10 +226,10 @@ def chat():
     
 
     if intent == "CHAT_BIASA":
-        last_jobs = session.get('last_jobs', [])
+        job_sesi = session.get('job_sesi', [])
         logger.info(f"🔍 CHAT_BIASA session data:")
-        logger.info(f"   Total jobs in session: {len(last_jobs)}")
-        for i, job in enumerate(last_jobs):
+        logger.info(f"   Total jobs in session: {len(job_sesi)}")
+        for i, job in enumerate(job_sesi):
             logger.info(f"   Job {i}: title={job.get('title')}, "
                         f"org={job.get('organization')}")
         
@@ -237,12 +237,12 @@ def chat():
         for msg in chat_history[-6:]:
             messages.append({"role": msg['role'], "content": msg['content']})
         
-        system_context = f"""Kamu adalah AI Internship Assistant yang ramah dan profesional, 
+        context = f"""Kamu adalah AI Internship Assistant yang ramah dan profesional, 
             khusus membantu mahasiswa Indonesia mencari informasi tentang magang.
 
             ================================================================
             KONTEKS DATA LOWONGAN TERAKHIR YANG DIBERIKAN:
-            {json.dumps(last_jobs, ensure_ascii=False, indent=2)}
+            {json.dumps(job_sesi, ensure_ascii=False, indent=2)}
             ================================================================
 
             ATURAN PENTING (WAJIB DIPATUHI):
@@ -279,7 +279,7 @@ def chat():
 
             PRINSIP UTAMA: LEBIH BAIK MENGAKUI TIDAK TAHU DARIPADA MENGARANG."""
         
-        messages.insert(0, {"role": "system", "content": system_context})
+        messages.insert(0, {"role": "system", "content": context})
         messages.append({"role": "user", "content": user_input})
         
         try:
@@ -290,34 +290,34 @@ def chat():
             return jsonify({"reply": f"Terjadi kesalahan pada AI: {str(e)}"})
     
     else:
-        analysis = extract_params(user_input)
-        jobs = call_job_api(analysis)
+        analisis = extract_params(user_input)
+        jobs = call_api(analisis)
         
         if not jobs:
             logger.info("No jobs found for query")
             return jsonify({
-                "reply": f"**Analisis Profil:**\n{analysis['reasoning']}\n\n"
+                "reply": f"**Analisis Profil:**\n{analisis['alasan']}\n\n"
                          f"Maaf, tidak ditemukan lowongan yang cocok saat ini. "
                          f"Hal ini dapat terjadi karena keterbatasan ketersediaan "
                          f"data lowongan dalam 7 hari terakhir."
             })
         
-        session['last_jobs'] = jobs[:10]
+        session['job_sesi'] = jobs[:10]
         logger.info(f"Saved {len(jobs[:10])} jobs to session")
         
-        jobs_payload = []
+        list_jobs = []
         for idx, job in enumerate(jobs[:10]):
-            jobs_payload.append({
+            list_jobs.append({
                 "index": idx,
                 "title": job.get("title", ""),
                 "company": job.get("organization", ""),
-                "location": safe_get_location(job),
+                "location": location_fix(job),
                 "description": job.get("ai_core_responsibilities") or job.get("description", "")
             })
         
         final_prompt = f"""
         PROFIL USER: {user_input}
-        DATA LOWONGAN: {json.dumps(jobs_payload)}
+        DATA LOWONGAN: {json.dumps(list_jobs)}
         
         TUGAS:
         Pilih maksimal 5 lowongan dari DATA LOWONGAN yang paling cocok dengan PROFIL USER.
@@ -343,42 +343,42 @@ def chat():
                 model=MODEL_NAME,
                 messages=[{"role": "user", "content": final_prompt}]
             )
-            ai_response = res['message']['content'].strip()
+            ai_respons = res['message']['content'].strip()
             
-            json_match = re.search(r'\{.*\}', ai_response, re.DOTALL)
-            parsed_recommendations = json.loads(json_match.group()) if json_match else json.loads(ai_response)
+            output_json = re.search(r'\{.*\}', ai_respons, re.DOTALL)
+            hasil_rekomendasi = json.loads(output_json.group()) if output_json else json.loads(ai_respons)
             
-            output_markdown = f"**Analisis :** {analysis['reasoning']}\n\n---\n\nBerikut adalah rekomendasi untukmu:\n\n"
+            output_final = f"**Analisis :** {analisis['alasan']}\n\n---\n\nBerikut adalah rekomendasi untukmu:\n\n"
             
-            recommendation_list = parsed_recommendations.get("rekomendasi", [])
-            for i, rec in enumerate(recommendation_list):
-                idx = int(rec.get("index", 0))
+            rekomendasi_list = hasil_rekomendasi.get("rekomendasi", [])
+            for i, recc in enumerate(rekomendasi_list):
+                idx = int(recc.get("index", 0))
                 
                 if idx >= len(jobs):
                     continue
                 
-                original_job = jobs[idx]
+                job_api = jobs[idx]
                 
-                posisi = original_job.get("title", "Tidak dicantumkan")
-                perusahaan = original_job.get("organization", "Tidak dicantumkan")
-                gaji = original_job.get("ai_salary_value", "Tidak dicantumkan")
-                reputasi = original_job.get("linkedin_org_followers", "0")
-                link_asli = original_job.get("url", "#")
+                posisi = job_api.get("title", "Tidak dicantumkan")
+                perusahaan = job_api.get("organization", "Tidak dicantumkan")
+                gaji = job_api.get("ai_salary_value", "Tidak dicantumkan")
+                reputasi = job_api.get("linkedin_org_followers", "0")
+                link_asli = job_api.get("url", "#")
                 
-                lokasi_id = rec.get("lokasi_indo", safe_get_location(original_job))
-                deskripsi_id = rec.get("deskripsi_indo", original_job.get("ai_core_responsibilities", "Tidak dicantumkan"))
-                alasan = rec.get("alasan_cocok", "Cocok dengan kualifikasi Anda.")
+                lokasi_id = recc.get("lokasi_indo", location_fix(job_api))
+                deskripsi_id = recc.get("deskripsi_indo", job_api.get("ai_core_responsibilities", "Tidak dicantumkan"))
+                alasan = recc.get("alasan_cocok", "Cocok dengan kualifikasi Anda.")
                 
-                output_markdown += f"{i+1}. **{posisi}** di **{perusahaan}**\n"
-                output_markdown += f"   📍 Lokasi: {lokasi_id}\n"
-                output_markdown += f"   💰 Gaji: {gaji}\n"
-                output_markdown += f"   📝 Deskripsi: {deskripsi_id}\n"
-                output_markdown += f"   ⭐ Reputasi: {reputasi} followers\n"
-                output_markdown += f"   🔗 Link: {link_asli}\n"
-                output_markdown += f"   💡 *Kenapa cocok?* {alasan}\n\n"
+                output_final += f"{i+1}. **{posisi}** di **{perusahaan}**\n"
+                output_final += f"   📍 Lokasi: {lokasi_id}\n"
+                output_final += f"   💰 Gaji: {gaji}\n"
+                output_final += f"   📝 Deskripsi: {deskripsi_id}\n"
+                output_final += f"   ⭐ Reputasi: {reputasi} followers\n"
+                output_final += f"   🔗 Link: {link_asli}\n"
+                output_final += f"   💡 *Kenapa cocok?* {alasan}\n\n"
             
-            logger.info(f"Generated {len(recommendation_list)} recommendations")
-            return jsonify({"reply": output_markdown})
+            logger.info(f"Generated {len(rekomendasi_list)} recommendations")
+            return jsonify({"reply": output_final})
             
         except json.JSONDecodeError as e:
             logger.error(f"JSON parse error: {e}")

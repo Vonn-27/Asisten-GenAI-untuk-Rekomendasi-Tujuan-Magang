@@ -623,3 +623,179 @@ Mau magang sebagai Data Analyst di Jak...'
 2026-07-16 16:43:52,170 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
 2026-07-16 16:43:52,170 - INFO - Generated 5 recommendations
 2026-07-16 16:43:52,178 - INFO - 127.0.0.1 - - [16/Jul/2026 16:43:52] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:40:10,962 - WARNING - RAPIDAPI_KEY tidak diset! Pakai environment variable atau .env file
+2026-07-16 18:40:11,000 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-16 18:40:11,000 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-16 18:40:11,002 - INFO -  * Restarting with stat
+2026-07-16 18:40:11,849 - WARNING - RAPIDAPI_KEY tidak diset! Pakai environment variable atau .env file
+2026-07-16 18:40:11,864 - WARNING -  * Debugger is active!
+2026-07-16 18:40:11,867 - INFO -  * Debugger PIN: 576-373-715
+2026-07-16 18:40:14,702 - INFO - Session cleared, new session started
+2026-07-16 18:40:14,732 - INFO - 127.0.0.1 - - [16/Jul/2026 18:40:14] "GET / HTTP/1.1" 200 -
+2026-07-16 18:41:00,283 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-16 18:41:00,283 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-16 18:41:00,284 - INFO -  * Restarting with stat
+2026-07-16 18:41:01,138 - WARNING -  * Debugger is active!
+2026-07-16 18:41:01,140 - INFO -  * Debugger PIN: 576-373-715
+2026-07-16 18:41:06,111 - INFO - Session cleared, new session started
+2026-07-16 18:41:06,114 - INFO - 127.0.0.1 - - [16/Jul/2026 18:41:06] "GET / HTTP/1.1" 200 -
+2026-07-16 18:41:08,302 - INFO - User input: 'halo...'
+2026-07-16 18:41:16,878 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:41:16,952 - INFO -    Total jobs in session: 0
+2026-07-16 18:41:17,908 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:41:17,909 - INFO - 127.0.0.1 - - [16/Jul/2026 18:41:17] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:41:40,130 - INFO - User input: 'saya mahasiswa lingkungan, adakah magang yang tersedia?...'
+2026-07-16 18:41:40,573 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:41:42,825 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:41:42,826 - INFO - Extracted params: query='Environmental OR Sustainability OR HSE OR Environment Officer', location='None', remote=False
+2026-07-16 18:41:42,826 - INFO - Calling API with params: {'title_filter': 'Environmental OR Sustainability OR HSE OR Environment Officer', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-07-16 18:41:45,818 - INFO - API returned 10 jobs
+2026-07-16 18:41:45,819 - INFO - Saved 10 jobs to session
+2026-07-16 18:41:53,623 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:41:53,624 - INFO - Generated 5 recommendations
+2026-07-16 18:41:53,634 - INFO - 127.0.0.1 - - [16/Jul/2026 18:41:53] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:42:33,599 - INFO - User input: 'untuk lowongan yang nomor satu itu 650 apa ya?...'
+2026-07-16 18:42:34,153 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:42:34,157 - INFO -    Total jobs in session: 10
+2026-07-16 18:42:34,157 - INFO -    Job 0: title=Stage Sustainability & Compliance, org=Petite Amélie
+2026-07-16 18:42:34,157 - INFO -    Job 1: title=Praktikant*in (M/W/D) Sustainability, org=Biodiversity in Good Company
+2026-07-16 18:42:34,157 - INFO -    Job 2: title=Sustainability Community Builder Intern (Sustainable Fashion Focus), org=C22
+2026-07-16 18:42:34,157 - INFO -    Job 3: title=Environmental Service Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:42:34,157 - INFO -    Job 4: title=Environmental Services Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:42:34,157 - INFO -    Job 5: title=Environmental Service Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:42:34,157 - INFO -    Job 6: title=Environmental Service Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:42:34,157 - INFO -    Job 7: title=Consultant Stagiaire Deal Advisory Sustainability F/H, org=KPMG France
+2026-07-16 18:42:34,163 - INFO -    Job 8: title=Environmental Services Aide, org=Hospital for Special Care
+2026-07-16 18:42:34,163 - INFO -    Job 9: title=2026 Graduate Sustainability Consultant - London, org=Hoare Lea
+2026-07-16 18:42:36,475 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:42:36,485 - INFO - 127.0.0.1 - - [16/Jul/2026 18:42:36] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:43:09,020 - INFO - User input: 'lowongan 1 itu gajinnya berapa ya...'
+2026-07-16 18:43:09,540 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:43:09,544 - INFO -    Total jobs in session: 10
+2026-07-16 18:43:09,544 - INFO -    Job 0: title=Stage Sustainability & Compliance, org=Petite Amélie
+2026-07-16 18:43:09,544 - INFO -    Job 1: title=Praktikant*in (M/W/D) Sustainability, org=Biodiversity in Good Company
+2026-07-16 18:43:09,544 - INFO -    Job 2: title=Sustainability Community Builder Intern (Sustainable Fashion Focus), org=C22
+2026-07-16 18:43:09,545 - INFO -    Job 3: title=Environmental Service Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:43:09,545 - INFO -    Job 4: title=Environmental Services Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:43:09,545 - INFO -    Job 5: title=Environmental Service Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:43:09,545 - INFO -    Job 6: title=Environmental Service Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:43:09,545 - INFO -    Job 7: title=Consultant Stagiaire Deal Advisory Sustainability F/H, org=KPMG France
+2026-07-16 18:43:09,545 - INFO -    Job 8: title=Environmental Services Aide, org=Hospital for Special Care
+2026-07-16 18:43:09,545 - INFO -    Job 9: title=2026 Graduate Sustainability Consultant - London, org=Hoare Lea
+2026-07-16 18:43:11,490 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:43:11,492 - INFO - 127.0.0.1 - - [16/Jul/2026 18:43:11] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:43:50,861 - INFO - User input: 'maksud saya yang Sustainability & Complianc...'
+2026-07-16 18:43:51,340 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:43:51,344 - INFO -    Total jobs in session: 10
+2026-07-16 18:43:51,344 - INFO -    Job 0: title=Stage Sustainability & Compliance, org=Petite Amélie
+2026-07-16 18:43:51,345 - INFO -    Job 1: title=Praktikant*in (M/W/D) Sustainability, org=Biodiversity in Good Company
+2026-07-16 18:43:51,345 - INFO -    Job 2: title=Sustainability Community Builder Intern (Sustainable Fashion Focus), org=C22
+2026-07-16 18:43:51,345 - INFO -    Job 3: title=Environmental Service Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:43:51,345 - INFO -    Job 4: title=Environmental Services Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:43:51,345 - INFO -    Job 5: title=Environmental Service Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:43:51,345 - INFO -    Job 6: title=Environmental Service Worker | Cleaner, org=Interior Health Authority
+2026-07-16 18:43:51,345 - INFO -    Job 7: title=Consultant Stagiaire Deal Advisory Sustainability F/H, org=KPMG France
+2026-07-16 18:43:51,345 - INFO -    Job 8: title=Environmental Services Aide, org=Hospital for Special Care
+2026-07-16 18:43:51,345 - INFO -    Job 9: title=2026 Graduate Sustainability Consultant - London, org=Hoare Lea
+2026-07-16 18:43:56,421 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:43:56,423 - INFO - 127.0.0.1 - - [16/Jul/2026 18:43:56] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:44:15,631 - INFO - Session cleared, new session started
+2026-07-16 18:44:15,633 - INFO - 127.0.0.1 - - [16/Jul/2026 18:44:15] "GET / HTTP/1.1" 200 -
+2026-07-16 18:44:43,066 - INFO - User input: 'saya mahasiswa informatika, bisakah kamu berikan lowongan magang di indonesia...'
+2026-07-16 18:44:43,703 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:44:45,297 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:44:45,297 - INFO - Extracted params: query='Software Developer OR Web Developer OR Coding Intern', location='Indonesia', remote=False
+2026-07-16 18:44:45,297 - INFO - Calling API with params: {'title_filter': 'Software Developer OR Web Developer OR Coding Intern', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-07-16 18:44:46,477 - INFO - API returned 0 jobs
+2026-07-16 18:44:46,478 - INFO - No jobs found for query
+2026-07-16 18:44:46,478 - INFO - 127.0.0.1 - - [16/Jul/2026 18:44:46] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:45:08,180 - INFO - User input: 'saya mahasiswa komunikasi, bisakah kamu berikan lowongan magang di indonesia...'
+2026-07-16 18:45:08,701 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:45:10,493 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:45:10,494 - INFO - Extracted params: query='Content Creator OR Social Media OR Digital Marketing OR Multimedia OR Creative', location='Indonesia', remote=False
+2026-07-16 18:45:10,494 - INFO - Calling API with params: {'title_filter': 'Content Creator OR Social Media OR Digital Marketing OR Multimedia OR Creative', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-07-16 18:45:11,915 - INFO - API returned 10 jobs
+2026-07-16 18:45:11,916 - INFO - Saved 10 jobs to session
+2026-07-16 18:45:21,118 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:45:21,118 - INFO - Generated 5 recommendations
+2026-07-16 18:45:21,122 - INFO - 127.0.0.1 - - [16/Jul/2026 18:45:21] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:45:51,162 - INFO - User input: 'bisakah kamu berikan info lanjut untuk lowongan yang Social Media Intern di CAMPBELL...'
+2026-07-16 18:45:51,684 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:45:53,698 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:45:53,699 - INFO - Extracted params: query='Social Media Intern OR Digital Marketing Intern OR Marketing Content Creator', location='Indonesia', remote=False
+2026-07-16 18:45:53,699 - INFO - Calling API with params: {'title_filter': 'Social Media Intern OR Digital Marketing Intern OR Marketing Content Creator', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-07-16 18:45:55,243 - INFO - API returned 7 jobs
+2026-07-16 18:45:55,244 - INFO - Saved 7 jobs to session
+2026-07-16 18:46:02,237 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:46:02,238 - INFO - Generated 4 recommendations
+2026-07-16 18:46:02,241 - INFO - 127.0.0.1 - - [16/Jul/2026 18:46:02] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:46:23,932 - INFO - User input: 'terima kasih...'
+2026-07-16 18:46:24,333 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:46:24,336 - INFO -    Total jobs in session: 7
+2026-07-16 18:46:24,337 - INFO -    Job 0: title=Social Media Intern, org=CAMPBELL
+2026-07-16 18:46:24,337 - INFO -    Job 1: title=Social Media Specialist Intern, org=Imoto Technologies - Indonesia
+2026-07-16 18:46:24,337 - INFO -    Job 2: title=Digital marketing Intern, org=HiLoker
+2026-07-16 18:46:24,337 - INFO -    Job 3: title=Social Media Intern (WFA), org=HiLoker
+2026-07-16 18:46:24,337 - INFO -    Job 4: title=Social Media Intern, org=Status Pro Sport Indonesia
+2026-07-16 18:46:24,337 - INFO -    Job 5: title=Social Media Intern, org=Ukirama
+2026-07-16 18:46:24,337 - INFO -    Job 6: title=Intern Social Media, org=Talco ID
+2026-07-16 18:46:25,332 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:46:25,334 - INFO - 127.0.0.1 - - [16/Jul/2026 18:46:25] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:46:33,275 - INFO - User input: 'aman...'
+2026-07-16 18:46:33,845 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:46:33,849 - INFO -    Total jobs in session: 7
+2026-07-16 18:46:33,850 - INFO -    Job 0: title=Social Media Intern, org=CAMPBELL
+2026-07-16 18:46:33,850 - INFO -    Job 1: title=Social Media Specialist Intern, org=Imoto Technologies - Indonesia
+2026-07-16 18:46:33,850 - INFO -    Job 2: title=Digital marketing Intern, org=HiLoker
+2026-07-16 18:46:33,850 - INFO -    Job 3: title=Social Media Intern (WFA), org=HiLoker
+2026-07-16 18:46:33,850 - INFO -    Job 4: title=Social Media Intern, org=Status Pro Sport Indonesia
+2026-07-16 18:46:33,850 - INFO -    Job 5: title=Social Media Intern, org=Ukirama
+2026-07-16 18:46:33,850 - INFO -    Job 6: title=Intern Social Media, org=Talco ID
+2026-07-16 18:46:35,287 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:46:35,290 - INFO - 127.0.0.1 - - [16/Jul/2026 18:46:35] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:47:18,455 - INFO - Session cleared, new session started
+2026-07-16 18:47:18,457 - INFO - 127.0.0.1 - - [16/Jul/2026 18:47:18] "GET / HTTP/1.1" 200 -
+2026-07-16 18:47:21,685 - INFO - User input: '....'
+2026-07-16 18:47:22,254 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:47:22,258 - INFO -    Total jobs in session: 0
+2026-07-16 18:47:23,289 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-16 18:47:23,290 - INFO - 127.0.0.1 - - [16/Jul/2026 18:47:23] "POST /chat HTTP/1.1" 200 -
+2026-07-16 18:47:32,868 - INFO - Session cleared, new session started
+2026-07-16 18:47:32,869 - INFO - 127.0.0.1 - - [16/Jul/2026 18:47:32] "GET / HTTP/1.1" 200 -
+2026-07-25 22:20:54,769 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-25 22:20:54,770 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-25 22:20:54,772 - INFO -  * Restarting with stat
+2026-07-25 22:20:55,666 - WARNING -  * Debugger is active!
+2026-07-25 22:20:55,668 - INFO -  * Debugger PIN: 426-133-222
+2026-07-25 22:20:57,547 - INFO - Session cleared, new session started
+2026-07-25 22:20:57,550 - INFO - 127.0.0.1 - - [25/Jul/2026 22:20:57] "GET / HTTP/1.1" 200 -
+2026-07-25 22:21:00,305 - INFO - User input: 'halo...'
+2026-07-25 22:21:31,068 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-25 22:21:31,144 - INFO -    Total jobs in session: 0
+2026-07-25 22:21:32,318 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-25 22:21:32,319 - INFO - 127.0.0.1 - - [25/Jul/2026 22:21:32] "POST /chat HTTP/1.1" 200 -
+2026-07-25 22:21:51,966 - INFO - User input: 'bisakah kamu cari lowongan magan saya mahasiswa informatika...'
+2026-07-25 22:21:52,349 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-25 22:21:54,418 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-25 22:21:54,419 - INFO - Extracted params: query='Software Developer OR Programmer OR Web Developer', location='Indonesia', remote=False
+2026-07-25 22:21:54,419 - INFO - Calling API with params: {'title_filter': 'Software Developer OR Programmer OR Web Developer', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-07-25 22:22:00,758 - INFO - API returned 1 jobs
+2026-07-25 22:22:00,759 - INFO - Saved 1 jobs to session
+2026-07-25 22:22:03,041 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-25 22:22:03,042 - INFO - Generated 1 recommendations
+2026-07-25 22:22:03,051 - INFO - 127.0.0.1 - - [25/Jul/2026 22:22:03] "POST /chat HTTP/1.1" 200 -
+2026-07-25 22:22:26,685 - INFO - Session cleared, new session started
+2026-07-25 22:22:26,693 - INFO - 127.0.0.1 - - [25/Jul/2026 22:22:26] "GET / HTTP/1.1" 200 -
+2026-07-25 22:22:50,263 - INFO - User input: 'saya mahasiswa teknik industri, bisakah kamu carikan tempat magang yang cocok...'
+2026-07-25 22:22:51,024 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-25 22:22:52,859 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-25 22:22:52,860 - INFO - Extracted params: query='Operations OR 'Operasional' OR Process Engineer OR 'Proses Engineer' OR Production OR 'Pembuatan'', location='None', remote=False
+2026-07-25 22:22:52,860 - INFO - Calling API with params: {'title_filter': "Operations OR 'Operasional' OR Process Engineer OR 'Proses Engineer' OR Production OR 'Pembuatan'", 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-07-25 22:22:54,432 - INFO - API returned 10 jobs
+2026-07-25 22:22:54,434 - INFO - Saved 10 jobs to session
+2026-07-25 22:22:59,972 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-07-25 22:22:59,973 - INFO - Generated 3 recommendations
+2026-07-25 22:22:59,977 - INFO - 127.0.0.1 - - [25/Jul/2026 22:22:59] "POST /chat HTTP/1.1" 200 -
