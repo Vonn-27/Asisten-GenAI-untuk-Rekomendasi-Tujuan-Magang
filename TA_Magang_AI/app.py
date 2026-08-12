@@ -181,7 +181,18 @@ def call_api(params):
         if r.status_code == 200:
             data = r.json()
             jobs = data if isinstance(data, list) else data.get('data', [])
-            logger.info(f"API returned {len(jobs)} jobs")
+            
+            # ==================== MODIFIKASI: LOGGING HASIL PENCARIAN API ====================
+            logger.info("=== SEARCH QUERY RESULT FROM API ===")
+            logger.info(f"Total Jobs Returned: {len(jobs)}")
+            if jobs:
+                for idx, job in enumerate(jobs):
+                    logger.info(f" [{idx+1}] Title: {job.get('title')} | Org: {job.get('organization')} | Location: {job.get('locations_derived')}")
+            else:
+                logger.warning("Tidak ada lowongan yang cocok dari API.")
+            logger.info("=====================================")
+            # =================================================================================
+            
             return jobs
         else:
             logger.error(f"API error: status {r.status_code}, response: {r.text[:200]}")
@@ -192,8 +203,6 @@ def call_api(params):
     except Exception as e:
         logger.error(f"API call failed: {e}")
         return []
-
-
 
 def location_fix(job):
     locations = job.get("locations_derived")
@@ -240,10 +249,8 @@ def chat():
         context = f"""Kamu adalah AI Internship Assistant yang ramah dan profesional, 
             khusus membantu mahasiswa Indonesia mencari informasi tentang magang.
 
-            ================================================================
             KONTEKS DATA LOWONGAN TERAKHIR YANG DIBERIKAN:
-            {json.dumps(job_sesi, ensure_ascii=False, indent=2)}
-            ================================================================
+            {json.dumps(job_sesi, ensure_ascii=False, indent=2)}          
 
             ATURAN PENTING (WAJIB DIPATUHI):
 
@@ -361,8 +368,8 @@ def chat():
                 
                 posisi = job_api.get("title", "Tidak dicantumkan")
                 perusahaan = job_api.get("organization", "Tidak dicantumkan")
-                gaji = job_api.get("ai_salary_value", "Tidak dicantumkan")
-                reputasi = job_api.get("linkedin_org_followers", "0")
+                gaji = job_api.get("ai_salary_value") or "Tidak dicantumkan"
+                reputasi = job_api.get("linkedin_org_followers") or "0"
                 link_asli = job_api.get("url", "#")
                 
                 lokasi_id = recc.get("lokasi_indo", location_fix(job_api))
