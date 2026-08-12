@@ -1055,3 +1055,435 @@ Mau magang sebagai Data Analyst di Jak...'
 2026-08-12 10:28:22,532 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
 2026-08-12 10:28:22,532 - INFO - Generated 2 recommendations
 2026-08-12 10:28:22,536 - INFO - 127.0.0.1 - - [12/Aug/2026 10:28:22] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:33:42,763 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-12 16:33:42,764 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-12 16:33:42,765 - INFO -  * Restarting with stat
+2026-08-12 16:33:43,821 - WARNING -  * Debugger is active!
+2026-08-12 16:33:43,824 - INFO -  * Debugger PIN: 426-133-222
+2026-08-12 16:33:47,938 - INFO - Session cleared, new session started
+2026-08-12 16:33:47,997 - INFO - 127.0.0.1 - - [12/Aug/2026 16:33:47] "GET / HTTP/1.1" 200 -
+2026-08-12 16:34:02,186 - INFO - User input: 'carikan magang yang berkaitan dengan informatika...'
+2026-08-12 16:34:51,511 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:34:53,521 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:34:53,521 - INFO - Extracted params: query='Software Developer OR Web Developer OR Informatikawan', location='Indonesia', remote=False
+2026-08-12 16:34:53,521 - INFO - Calling API with params: {'title_filter': 'Software Developer OR Web Developer OR Informatikawan', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:34:54,957 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:34:54,957 - INFO - Total Jobs Returned: 1
+2026-08-12 16:34:54,957 - INFO -  [1] Title: SOFTWARE DEVELOPER - REACT JS | Org: Drishti Works | Location: ['Indonesia']
+2026-08-12 16:34:54,957 - INFO - =====================================
+2026-08-12 16:34:54,959 - INFO - Saved 1 jobs to session
+2026-08-12 16:34:57,236 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:34:57,237 - INFO - Generated 1 recommendations
+2026-08-12 16:34:57,247 - INFO - 127.0.0.1 - - [12/Aug/2026 16:34:57] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:35:06,776 - INFO - Session cleared, new session started
+2026-08-12 16:35:06,782 - INFO - 127.0.0.1 - - [12/Aug/2026 16:35:06] "GET / HTTP/1.1" 200 -
+2026-08-12 16:36:25,820 - INFO - User input: 'Saya mahasiswa yang menguasai Microsoft Excel dan Tableau. Rekomendasikan tempat magang di bidang Bu...'
+2026-08-12 16:36:26,078 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:36:28,598 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:36:28,598 - INFO - Extracted params: query='Business Analyst OR Data Analyst OR Excel Specialist', location='None', remote=False
+2026-08-12 16:36:28,598 - INFO - Calling API with params: {'title_filter': 'Business Analyst OR Data Analyst OR Excel Specialist', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:36:31,243 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:36:31,243 - INFO - Total Jobs Returned: 10
+2026-08-12 16:36:31,243 - INFO -  [1] Title: Business Analyst | Org: My Amazon Guy | Location: ['Philippines']
+2026-08-12 16:36:31,243 - INFO -  [2] Title: Data Analyst | Org: GenesectAi | Location: ['India']
+2026-08-12 16:36:31,243 - INFO -  [3] Title: Data Analyst Internship | Excel | SQL | Dashboarding | Org: Wake Up Whistle | Location: ['India']
+2026-08-12 16:36:31,243 - INFO -  [4] Title: Data Analyst Intern | Excel | SQL | Power BI | Python | Org: Wake Up Whistle | Location: ['India']
+2026-08-12 16:36:31,244 - INFO -  [5] Title: Business Analyst Intern | SQL | Excel | Power BI | Analytics | Org: ArGo Intern | Location: ['India']
+2026-08-12 16:36:31,244 - INFO -  [6] Title: Data Analyst | Org: GenesectAi | Location: ['India']
+2026-08-12 16:36:31,244 - INFO -  [7] Title: Data Analyst | Org: Nexal IIT | Location: ['India']
+2026-08-12 16:36:31,244 - INFO -  [8] Title: [Uni - Jan till Jun 2027] Business & Strategy Analyst Intern (AI and Smart Systems) | Org: NCS Group | Location: ['Singapore, Singapore']
+2026-08-12 16:36:31,244 - INFO -  [9] Title: Data Analyst, Subways Resource & Admin Support, Emerging Talent Intern (Fall) | Org: Metropolitan Transportation Authority | Location: ['New York, New York, United States']
+2026-08-12 16:36:31,244 - INFO -  [10] Title: Stage - Data Analyst F/H | Org: Enedis | Location: ['Paris, Ile-de-France, France']
+2026-08-12 16:36:31,244 - INFO - =====================================
+2026-08-12 16:36:31,245 - INFO - Saved 10 jobs to session
+2026-08-12 16:36:40,975 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:36:40,975 - INFO - Generated 5 recommendations
+2026-08-12 16:36:40,979 - INFO - 127.0.0.1 - - [12/Aug/2026 16:36:40] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:40:55,956 - INFO - Session cleared, new session started
+2026-08-12 16:40:55,959 - INFO - 127.0.0.1 - - [12/Aug/2026 16:40:55] "GET / HTTP/1.1" 200 -
+2026-08-12 16:40:58,963 - INFO - User input: 'Saya mahasiswa yang menguasai Microsoft Excel dan Tableau. Rekomendasikan tempat magang di bidang Bu...'
+2026-08-12 16:40:59,241 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:41:01,629 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:41:01,629 - INFO - Extracted params: query='Business Analyst OR Data Analyst OR Analyst', location='Indonesia', remote=False
+2026-08-12 16:41:01,629 - INFO - Calling API with params: {'title_filter': 'Business Analyst OR Data Analyst OR Analyst', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:41:02,851 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:41:02,851 - INFO - Total Jobs Returned: 2
+2026-08-12 16:41:02,851 - INFO -  [1] Title: Business Data Analyst Intern (A26073) | Org: AI Rudder | Location: ['Tangerang, Banten, Indonesia']
+2026-08-12 16:41:02,851 - INFO -  [2] Title: Sales Support Analyst Intern  | Org: SKINTIFIC | Location: ['Tangerang, Banten, Indonesia']
+2026-08-12 16:41:02,851 - INFO - =====================================
+2026-08-12 16:41:02,852 - INFO - Saved 2 jobs to session
+2026-08-12 16:41:07,598 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:41:07,598 - INFO - Generated 2 recommendations
+2026-08-12 16:41:07,602 - INFO - 127.0.0.1 - - [12/Aug/2026 16:41:07] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:43:22,071 - INFO - Session cleared, new session started
+2026-08-12 16:43:22,073 - INFO - 127.0.0.1 - - [12/Aug/2026 16:43:22] "GET / HTTP/1.1" 200 -
+2026-08-12 16:43:27,885 - INFO - User input: 'Saya mahasiswa Informatika yang menguasai desain UI/UX. Berikan rekomendasi tempat magang....'
+2026-08-12 16:43:28,153 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:43:30,541 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:43:30,542 - INFO - Extracted params: query='UI/UX Designer OR User Experience Designer OR Desainer UI/UX', location='None', remote=False
+2026-08-12 16:43:30,542 - INFO - Calling API with params: {'title_filter': 'UI/UX Designer OR User Experience Designer OR Desainer UI/UX', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:43:31,935 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:43:31,935 - INFO - Total Jobs Returned: 6
+2026-08-12 16:43:31,935 - INFO -  [1] Title: UI/UX, Digital Assets & Multimedia Designer (Temporary Contract) | Org: SAP | Location: ['Cairo, Cairo, Egypt']
+2026-08-12 16:43:31,935 - INFO -  [2] Title: User Experience Designer | Org: Zetheta Algorithms Private Limited | Location: ['India']
+2026-08-12 16:43:31,935 - INFO -  [3] Title: User Experience Designer | Org: Uni.AiHUb | Location: ['India']
+2026-08-12 16:43:31,935 - INFO -  [4] Title: UI/UX Designer | Org: Web3task PVT LTD | Location: ['Noida, Uttar Pradesh, India']
+2026-08-12 16:43:31,935 - INFO -  [5] Title: UI/UX Designer | Org: Nowscripts | Location: ['Itanagar, Arunachal Pradesh, India']
+2026-08-12 16:43:31,935 - INFO -  [6] Title: Intern UI/UX Designer | Org: Upview Technologies Inc. | Location: ['Colombo, Western Province, Sri Lanka']
+2026-08-12 16:43:31,935 - INFO - =====================================
+2026-08-12 16:43:31,936 - INFO - Saved 6 jobs to session
+2026-08-12 16:43:42,681 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:43:42,682 - ERROR - JSON parse error: Expecting ',' delimiter: line 32 column 5 (char 2921)
+2026-08-12 16:43:42,686 - INFO - 127.0.0.1 - - [12/Aug/2026 16:43:42] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:43:57,403 - INFO - Session cleared, new session started
+2026-08-12 16:43:57,406 - INFO - 127.0.0.1 - - [12/Aug/2026 16:43:57] "GET / HTTP/1.1" 200 -
+2026-08-12 16:44:02,336 - INFO - User input: 'Saya mahasiswa Informatika yang menguasai desain UI/UX. Berikan rekomendasi tempat magang....'
+2026-08-12 16:44:02,587 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:44:04,677 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:44:04,677 - INFO - Extracted params: query='UI/UX Designer OR User Experience Researcher OR Product Designer', location='Indonesia', remote=False
+2026-08-12 16:44:04,677 - INFO - Calling API with params: {'title_filter': 'UI/UX Designer OR User Experience Researcher OR Product Designer', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:44:05,779 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:44:05,780 - INFO - Total Jobs Returned: 0
+2026-08-12 16:44:05,780 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:44:05,780 - INFO - =====================================
+2026-08-12 16:44:05,781 - INFO - No jobs found for query
+2026-08-12 16:44:05,781 - INFO - 127.0.0.1 - - [12/Aug/2026 16:44:05] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:44:14,217 - INFO - Session cleared, new session started
+2026-08-12 16:44:14,217 - INFO - 127.0.0.1 - - [12/Aug/2026 16:44:14] "GET / HTTP/1.1" 200 -
+2026-08-12 16:44:17,022 - INFO - User input: '2a. Saya mahasiswa Informatika yang menguasai desain UI/UX. Berikan rekomendasi tempat magang....'
+2026-08-12 16:44:17,285 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:44:20,050 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:44:20,050 - INFO - Extracted params: query='UI/UX Designer OR Desainer Grafis OR User Experience (UX) Specialist', location='None', remote=False
+2026-08-12 16:44:20,050 - INFO - Calling API with params: {'title_filter': 'UI/UX Designer OR Desainer Grafis OR User Experience (UX) Specialist', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:44:21,441 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:44:21,441 - INFO - Total Jobs Returned: 4
+2026-08-12 16:44:21,441 - INFO -  [1] Title: UI/UX, Digital Assets & Multimedia Designer (Temporary Contract) | Org: SAP | Location: ['Cairo, Cairo, Egypt']
+2026-08-12 16:44:21,442 - INFO -  [2] Title: UI/UX Designer | Org: Web3task PVT LTD | Location: ['Noida, Uttar Pradesh, India']
+2026-08-12 16:44:21,442 - INFO -  [3] Title: UI/UX Designer | Org: Nowscripts | Location: ['Itanagar, Arunachal Pradesh, India']
+2026-08-12 16:44:21,442 - INFO -  [4] Title: Intern UI/UX Designer | Org: Upview Technologies Inc. | Location: ['Colombo, Western Province, Sri Lanka']
+2026-08-12 16:44:21,442 - INFO - =====================================
+2026-08-12 16:44:21,443 - INFO - Saved 4 jobs to session
+2026-08-12 16:44:30,152 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:44:30,152 - INFO - Generated 4 recommendations
+2026-08-12 16:44:30,156 - INFO - 127.0.0.1 - - [12/Aug/2026 16:44:30] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:46:07,161 - INFO - Session cleared, new session started
+2026-08-12 16:46:07,164 - INFO - 127.0.0.1 - - [12/Aug/2026 16:46:07] "GET / HTTP/1.1" 200 -
+2026-08-12 16:46:09,893 - INFO - User input: 'Saya mahasiswa Informatika yang menguasai desain UI/UX. Berikan rekomendasi tempat magang di Indones...'
+2026-08-12 16:46:10,166 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:46:12,384 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:46:12,384 - INFO - Extracted params: query='UI/UX Designer OR User Experience Designer OR Desainer UI/UX', location='Indonesia', remote=False
+2026-08-12 16:46:12,384 - INFO - Calling API with params: {'title_filter': 'UI/UX Designer OR User Experience Designer OR Desainer UI/UX', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:46:14,291 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:46:14,292 - INFO - Total Jobs Returned: 0
+2026-08-12 16:46:14,292 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:46:14,292 - INFO - =====================================
+2026-08-12 16:46:14,293 - INFO - No jobs found for query
+2026-08-12 16:46:14,293 - INFO - 127.0.0.1 - - [12/Aug/2026 16:46:14] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:46:21,057 - INFO - Session cleared, new session started
+2026-08-12 16:46:21,058 - INFO - 127.0.0.1 - - [12/Aug/2026 16:46:21] "GET / HTTP/1.1" 200 -
+2026-08-12 16:46:23,797 - INFO - User input: 'Saya mahasiswa Informatika yang menguasai desain UI/UX. Berikan rekomendasi tempat magang di Indones...'
+2026-08-12 16:46:24,031 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:46:26,195 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:46:26,195 - INFO - Extracted params: query='UI/UX Designer OR Desainer Grafis OR Desainer Produk', location='Indonesia', remote=False
+2026-08-12 16:46:26,196 - INFO - Calling API with params: {'title_filter': 'UI/UX Designer OR Desainer Grafis OR Desainer Produk', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:46:27,274 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:46:27,274 - INFO - Total Jobs Returned: 0
+2026-08-12 16:46:27,274 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:46:27,274 - INFO - =====================================
+2026-08-12 16:46:27,275 - INFO - No jobs found for query
+2026-08-12 16:46:27,275 - INFO - 127.0.0.1 - - [12/Aug/2026 16:46:27] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:48:21,020 - INFO - Session cleared, new session started
+2026-08-12 16:48:21,021 - INFO - 127.0.0.1 - - [12/Aug/2026 16:48:21] "GET / HTTP/1.1" 200 -
+2026-08-12 16:48:27,966 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer...'
+2026-08-12 16:48:28,224 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:48:30,445 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:48:30,446 - INFO - Extracted params: query='Environmental Engineer OR Sustainability Specialist OR Waste Management Engineer', location='Indonesia', remote=False
+2026-08-12 16:48:30,446 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability Specialist OR Waste Management Engineer', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:48:31,591 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:48:31,591 - INFO - Total Jobs Returned: 0
+2026-08-12 16:48:31,591 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:48:31,592 - INFO - =====================================
+2026-08-12 16:48:31,593 - INFO - No jobs found for query
+2026-08-12 16:48:31,593 - INFO - 127.0.0.1 - - [12/Aug/2026 16:48:31] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:48:35,291 - INFO - Session cleared, new session started
+2026-08-12 16:48:35,292 - INFO - 127.0.0.1 - - [12/Aug/2026 16:48:35] "GET / HTTP/1.1" 200 -
+2026-08-12 16:48:37,899 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer...'
+2026-08-12 16:48:38,124 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:48:40,101 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:48:40,102 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR HSE OR EHS', location='Indonesia', remote=False
+2026-08-12 16:48:40,102 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR HSE OR EHS', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:48:41,238 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:48:41,238 - INFO - Total Jobs Returned: 3
+2026-08-12 16:48:41,238 - INFO -  [1] Title: Intern HSE - GM | Org: PT Astra International Tbk | Location: ['Special capital Region of Jakarta, Java, Indonesia']
+2026-08-12 16:48:41,238 - INFO -  [2] Title: HSE Intern | Org: ALVA | Location: ['Bekasi, West Java, Indonesia']
+2026-08-12 16:48:41,239 - INFO -  [3] Title: EHS Intern | Org: PepsiCo | Location: ['Kecamatan Cikarang Pusat, West Java, Indonesia']
+2026-08-12 16:48:41,239 - INFO - =====================================
+2026-08-12 16:48:41,240 - INFO - Saved 3 jobs to session
+2026-08-12 16:48:48,260 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:48:48,260 - INFO - Generated 3 recommendations
+2026-08-12 16:48:48,264 - INFO - 127.0.0.1 - - [12/Aug/2026 16:48:48] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:48:50,691 - INFO - Session cleared, new session started
+2026-08-12 16:48:50,693 - INFO - 127.0.0.1 - - [12/Aug/2026 16:48:50] "GET / HTTP/1.1" 200 -
+2026-08-12 16:48:56,698 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer...'
+2026-08-12 16:48:56,930 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:48:59,172 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:48:59,172 - INFO - Extracted params: query='Environmental Engineer OR Sustainability Specialist OR HSE Officer', location='Indonesia', remote=False
+2026-08-12 16:48:59,172 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability Specialist OR HSE Officer', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:49:00,295 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:49:00,296 - INFO - Total Jobs Returned: 0
+2026-08-12 16:49:00,296 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:49:00,296 - INFO - =====================================
+2026-08-12 16:49:00,297 - INFO - No jobs found for query
+2026-08-12 16:49:00,297 - INFO - 127.0.0.1 - - [12/Aug/2026 16:49:00] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:49:08,222 - INFO - Session cleared, new session started
+2026-08-12 16:49:08,223 - INFO - 127.0.0.1 - - [12/Aug/2026 16:49:08] "GET / HTTP/1.1" 200 -
+2026-08-12 16:49:08,551 - INFO - Session cleared, new session started
+2026-08-12 16:49:08,551 - INFO - 127.0.0.1 - - [12/Aug/2026 16:49:08] "GET / HTTP/1.1" 200 -
+2026-08-12 16:49:08,691 - INFO - Session cleared, new session started
+2026-08-12 16:49:08,691 - INFO - 127.0.0.1 - - [12/Aug/2026 16:49:08] "GET / HTTP/1.1" 200 -
+2026-08-12 16:49:13,062 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer...'
+2026-08-12 16:49:13,295 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:49:15,332 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:49:15,333 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR HSE OR EHS', location='Indonesia', remote=False
+2026-08-12 16:49:15,333 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR HSE OR EHS', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:49:16,804 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:49:16,804 - INFO - Total Jobs Returned: 3
+2026-08-12 16:49:16,804 - INFO -  [1] Title: Intern HSE - GM | Org: PT Astra International Tbk | Location: ['Special capital Region of Jakarta, Java, Indonesia']
+2026-08-12 16:49:16,804 - INFO -  [2] Title: HSE Intern | Org: ALVA | Location: ['Bekasi, West Java, Indonesia']
+2026-08-12 16:49:16,804 - INFO -  [3] Title: EHS Intern | Org: PepsiCo | Location: ['Kecamatan Cikarang Pusat, West Java, Indonesia']
+2026-08-12 16:49:16,804 - INFO - =====================================
+2026-08-12 16:49:16,805 - INFO - Saved 3 jobs to session
+2026-08-12 16:49:21,444 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:49:21,444 - INFO - Generated 2 recommendations
+2026-08-12 16:49:21,448 - INFO - 127.0.0.1 - - [12/Aug/2026 16:49:21] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:51:37,069 - INFO - Session cleared, new session started
+2026-08-12 16:51:37,071 - INFO - 127.0.0.1 - - [12/Aug/2026 16:51:37] "GET / HTTP/1.1" 200 -
+2026-08-12 16:51:47,488 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer dimana saja...'
+2026-08-12 16:51:47,747 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:51:49,972 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:51:49,972 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR HSE Specialist OR Environment Officer', location='None', remote=False
+2026-08-12 16:51:49,972 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR HSE Specialist OR Environment Officer', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:51:51,705 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:51:51,705 - INFO - Total Jobs Returned: 10
+2026-08-12 16:51:51,705 - INFO -  [1] Title: ESG & Sustainability Intern, Singapore | Org: Industrious Asia Pacific | Location: ['Singapore, Singapore']
+2026-08-12 16:51:51,705 - INFO -  [2] Title: Sustainability Intern | Org: Tolaram | Location: ['Singapore, Singapore']
+2026-08-12 16:51:51,705 - INFO -  [3] Title: Sustainability Intern | Org: Casall | Location: ['Stockholm, Sweden']
+2026-08-12 16:51:51,705 - INFO -  [4] Title: Working Student (m/f/d) - Sustainability Management | Org: Clariant | Location: ['München, Brandenburg, Germany']
+2026-08-12 16:51:51,705 - INFO -  [5] Title: Sustainability Intern | Org: SM Investments | Location: ['Pasay, Metro Manila, Philippines']
+2026-08-12 16:51:51,706 - INFO -  [6] Title: Environmental Management and Sustainability Specialist | Org: QinetiQ | Location: ['Bristol, England, United Kingdom']
+2026-08-12 16:51:51,706 - INFO -  [7] Title: Deal Advisory - Infrastructure, Capital Projects, & Sustainability Summer Intern - Toronto - Summer 2027 | Org: KPMG Canada | Location: ['Toronto, Ontario, Canada']
+2026-08-12 16:51:51,706 - INFO -  [8] Title: Working Student (f/m/d) - Sustainability Controlling Support | Org: SAP | Location: ['Walldorf, Baden-Württemberg, Germany']
+2026-08-12 16:51:51,706 - INFO -  [9] Title: Sustainability and Social Impact Internship | Org: Transcendent | Location: ['Madrid, Community of Madrid, Spain']
+2026-08-12 16:51:51,706 - INFO -  [10] Title: Sustainability business support | Org: Avertim | Location: ['Brussels, Brussels-Capital, Belgium']
+2026-08-12 16:51:51,706 - INFO - =====================================
+2026-08-12 16:51:51,707 - INFO - Saved 10 jobs to session
+2026-08-12 16:52:00,870 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:52:00,871 - INFO - Generated 4 recommendations
+2026-08-12 16:52:00,874 - INFO - 127.0.0.1 - - [12/Aug/2026 16:52:00] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:53:53,626 - INFO - Session cleared, new session started
+2026-08-12 16:53:53,628 - INFO - 127.0.0.1 - - [12/Aug/2026 16:53:53] "GET / HTTP/1.1" 200 -
+2026-08-12 16:53:59,612 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer di Indonesi...'
+2026-08-12 16:53:59,889 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:54:01,768 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:54:01,769 - INFO - Extracted params: query='Environmental Engineer OR Sustainability Specialist OR EHS Officer', location='Indonesia', remote=False
+2026-08-12 16:54:01,769 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability Specialist OR EHS Officer', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:54:03,270 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:54:03,270 - INFO - Total Jobs Returned: 0
+2026-08-12 16:54:03,270 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:54:03,270 - INFO - =====================================
+2026-08-12 16:54:03,271 - INFO - No jobs found for query
+2026-08-12 16:54:03,271 - INFO - 127.0.0.1 - - [12/Aug/2026 16:54:03] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:54:09,089 - INFO - Session cleared, new session started
+2026-08-12 16:54:09,090 - INFO - 127.0.0.1 - - [12/Aug/2026 16:54:09] "GET / HTTP/1.1" 200 -
+2026-08-12 16:54:11,296 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer di Indonesi...'
+2026-08-12 16:54:11,520 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:54:13,447 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:54:13,447 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR HSE Specialist', location='Indonesia', remote=False
+2026-08-12 16:54:13,447 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR HSE Specialist', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:54:14,603 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:54:14,604 - INFO - Total Jobs Returned: 0
+2026-08-12 16:54:14,604 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:54:14,604 - INFO - =====================================
+2026-08-12 16:54:14,605 - INFO - No jobs found for query
+2026-08-12 16:54:14,605 - INFO - 127.0.0.1 - - [12/Aug/2026 16:54:14] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:54:16,730 - INFO - Session cleared, new session started
+2026-08-12 16:54:16,731 - INFO - 127.0.0.1 - - [12/Aug/2026 16:54:16] "GET / HTTP/1.1" 200 -
+2026-08-12 16:54:19,477 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer di Indonesi...'
+2026-08-12 16:54:19,703 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:54:21,542 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:54:21,542 - INFO - Extracted params: query='Environmental Engineer OR Sustainability Specialist OR HSE Officer', location='Indonesia', remote=False
+2026-08-12 16:54:21,542 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability Specialist OR HSE Officer', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:54:22,867 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:54:22,867 - INFO - Total Jobs Returned: 0
+2026-08-12 16:54:22,867 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:54:22,867 - INFO - =====================================
+2026-08-12 16:54:22,868 - INFO - No jobs found for query
+2026-08-12 16:54:22,868 - INFO - 127.0.0.1 - - [12/Aug/2026 16:54:22] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:54:32,377 - INFO - Session cleared, new session started
+2026-08-12 16:54:32,378 - INFO - 127.0.0.1 - - [12/Aug/2026 16:54:32] "GET / HTTP/1.1" 200 -
+2026-08-12 16:54:48,725 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-12 16:54:48,725 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-12 16:54:48,727 - INFO -  * Restarting with stat
+2026-08-12 16:54:49,610 - WARNING -  * Debugger is active!
+2026-08-12 16:54:49,613 - INFO -  * Debugger PIN: 426-133-222
+2026-08-12 16:54:52,060 - INFO - Session cleared, new session started
+2026-08-12 16:54:52,063 - INFO - 127.0.0.1 - - [12/Aug/2026 16:54:52] "GET / HTTP/1.1" 200 -
+2026-08-12 16:54:55,611 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer di Indonesi...'
+2026-08-12 16:54:55,838 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:54:58,055 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:54:58,055 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR EHS Engineer', location='Indonesia', remote=False
+2026-08-12 16:54:58,055 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR EHS Engineer', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:54:59,203 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:54:59,203 - INFO - Total Jobs Returned: 0
+2026-08-12 16:54:59,203 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:54:59,204 - INFO - =====================================
+2026-08-12 16:54:59,205 - INFO - No jobs found for query
+2026-08-12 16:54:59,205 - INFO - 127.0.0.1 - - [12/Aug/2026 16:54:59] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:55:04,826 - INFO - Session cleared, new session started
+2026-08-12 16:55:04,827 - INFO - 127.0.0.1 - - [12/Aug/2026 16:55:04] "GET / HTTP/1.1" 200 -
+2026-08-12 16:55:07,375 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer di Indonesi...'
+2026-08-12 16:55:07,604 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:55:09,810 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:55:09,810 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR Waste Management Specialist', location='Indonesia', remote=False
+2026-08-12 16:55:09,811 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR Waste Management Specialist', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:55:11,782 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:55:11,783 - INFO - Total Jobs Returned: 0
+2026-08-12 16:55:11,783 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:55:11,783 - INFO - =====================================
+2026-08-12 16:55:11,784 - INFO - No jobs found for query
+2026-08-12 16:55:11,784 - INFO - 127.0.0.1 - - [12/Aug/2026 16:55:11] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:55:45,017 - INFO -  * Detected change in 'D:\\TA\\TA_Magang_AI\\app.py', reloading
+2026-08-12 16:55:45,076 - INFO -  * Restarting with stat
+2026-08-12 16:55:45,921 - WARNING -  * Debugger is active!
+2026-08-12 16:55:45,924 - INFO -  * Debugger PIN: 426-133-222
+2026-08-12 16:55:48,817 - INFO - Session cleared, new session started
+2026-08-12 16:55:48,821 - INFO - 127.0.0.1 - - [12/Aug/2026 16:55:48] "GET / HTTP/1.1" 200 -
+2026-08-12 16:55:51,202 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer di Indonesi...'
+2026-08-12 16:55:51,428 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:55:53,867 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:55:53,867 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR Waste Management Specialist', location='Indonesia', remote=False
+2026-08-12 16:55:53,867 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR Waste Management Specialist', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:55:55,020 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:55:55,020 - INFO - Total Jobs Returned: 0
+2026-08-12 16:55:55,020 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:55:55,020 - INFO - =====================================
+2026-08-12 16:55:55,021 - INFO - No jobs found for query
+2026-08-12 16:55:55,021 - INFO - 127.0.0.1 - - [12/Aug/2026 16:55:55] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:56:17,922 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer. kalo bisa ...'
+2026-08-12 16:56:18,192 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:56:20,361 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:56:20,362 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR HSE Specialist', location='Indonesia', remote=False
+2026-08-12 16:56:20,362 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR HSE Specialist', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:56:21,669 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:56:21,670 - INFO - Total Jobs Returned: 0
+2026-08-12 16:56:21,670 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:56:21,670 - INFO - =====================================
+2026-08-12 16:56:21,671 - INFO - No jobs found for query
+2026-08-12 16:56:21,671 - INFO - 127.0.0.1 - - [12/Aug/2026 16:56:21] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:56:52,383 - INFO - Session cleared, new session started
+2026-08-12 16:56:52,384 - INFO - 127.0.0.1 - - [12/Aug/2026 16:56:52] "GET / HTTP/1.1" 200 -
+2026-08-12 16:56:56,988 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer di Indonesi...'
+2026-08-12 16:56:57,239 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:56:59,299 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:56:59,300 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR HSE Specialist', location='Indonesia', remote=False
+2026-08-12 16:56:59,300 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR HSE Specialist', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:57:00,402 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:57:00,402 - INFO - Total Jobs Returned: 0
+2026-08-12 16:57:00,402 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:57:00,402 - INFO - =====================================
+2026-08-12 16:57:00,403 - INFO - No jobs found for query
+2026-08-12 16:57:00,403 - INFO - 127.0.0.1 - - [12/Aug/2026 16:57:00] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:57:07,089 - INFO - Session cleared, new session started
+2026-08-12 16:57:07,090 - INFO - 127.0.0.1 - - [12/Aug/2026 16:57:07] "GET / HTTP/1.1" 200 -
+2026-08-12 16:57:07,353 - INFO - Session cleared, new session started
+2026-08-12 16:57:07,354 - INFO - 127.0.0.1 - - [12/Aug/2026 16:57:07] "GET / HTTP/1.1" 200 -
+2026-08-12 16:57:07,477 - INFO - Session cleared, new session started
+2026-08-12 16:57:07,478 - INFO - 127.0.0.1 - - [12/Aug/2026 16:57:07] "GET / HTTP/1.1" 200 -
+2026-08-12 16:57:07,859 - INFO - Session cleared, new session started
+2026-08-12 16:57:07,860 - INFO - 127.0.0.1 - - [12/Aug/2026 16:57:07] "GET / HTTP/1.1" 200 -
+2026-08-12 16:57:13,479 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer di Indonesi...'
+2026-08-12 16:57:13,713 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:57:15,710 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:57:15,710 - INFO - Extracted params: query='Environmental Engineer OR Sustainability Specialist OR HSE Officer', location='Indonesia', remote=False
+2026-08-12 16:57:15,710 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability Specialist OR HSE Officer', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:57:16,813 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:57:16,813 - INFO - Total Jobs Returned: 0
+2026-08-12 16:57:16,814 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:57:16,814 - INFO - =====================================
+2026-08-12 16:57:16,815 - INFO - No jobs found for query
+2026-08-12 16:57:16,815 - INFO - 127.0.0.1 - - [12/Aug/2026 16:57:16] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:57:30,097 - INFO - Session cleared, new session started
+2026-08-12 16:57:30,097 - INFO - 127.0.0.1 - - [12/Aug/2026 16:57:30] "GET / HTTP/1.1" 200 -
+2026-08-12 16:57:39,393 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer...'
+2026-08-12 16:57:39,644 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:57:41,366 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:57:41,366 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR HSE Specialist', location='Indonesia', remote=False
+2026-08-12 16:57:41,366 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR HSE Specialist', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:57:44,770 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:57:44,770 - INFO - Total Jobs Returned: 0
+2026-08-12 16:57:44,770 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:57:44,770 - INFO - =====================================
+2026-08-12 16:57:44,771 - INFO - No jobs found for query
+2026-08-12 16:57:44,771 - INFO - 127.0.0.1 - - [12/Aug/2026 16:57:44] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:57:47,340 - INFO - Session cleared, new session started
+2026-08-12 16:57:47,341 - INFO - 127.0.0.1 - - [12/Aug/2026 16:57:47] "GET / HTTP/1.1" 200 -
+2026-08-12 16:57:49,348 - INFO - User input: 'Saya mahasiswa Teknik Lingkungan. Carikan tempat magang di bidang Environmental Engineer di Indonesi...'
+2026-08-12 16:57:49,601 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:57:51,660 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:57:51,661 - INFO - Extracted params: query='Environmental Engineer OR Sustainability OR EHS Specialist', location='Indonesia', remote=False
+2026-08-12 16:57:51,661 - INFO - Calling API with params: {'title_filter': 'Environmental Engineer OR Sustainability OR EHS Specialist', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:57:52,773 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:57:52,773 - INFO - Total Jobs Returned: 0
+2026-08-12 16:57:52,773 - WARNING - Tidak ada lowongan yang cocok dari API.
+2026-08-12 16:57:52,773 - INFO - =====================================
+2026-08-12 16:57:52,774 - INFO - No jobs found for query
+2026-08-12 16:57:52,774 - INFO - 127.0.0.1 - - [12/Aug/2026 16:57:52] "POST /chat HTTP/1.1" 200 -
+2026-08-12 16:59:27,199 - INFO - Session cleared, new session started
+2026-08-12 16:59:27,200 - INFO - 127.0.0.1 - - [12/Aug/2026 16:59:27] "GET / HTTP/1.1" 200 -
+2026-08-12 16:59:33,329 - INFO - User input: 'Saya mahasiswa Teknik Kimia yang ahli termodinamika. Rekomendasikan lokasi magang dimana saja...'
+2026-08-12 16:59:33,585 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:59:35,771 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:59:35,771 - INFO - Extracted params: query='Thermodynamic Engineer OR Process Engineer OR R&D OR Research AND Development', location='None', remote=False
+2026-08-12 16:59:35,771 - INFO - Calling API with params: {'title_filter': 'Thermodynamic Engineer OR Process Engineer OR R&D OR Research AND Development', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 16:59:37,557 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 16:59:37,557 - INFO - Total Jobs Returned: 10
+2026-08-12 16:59:37,557 - INFO -  [1] Title: Process Integration Engineer | Org: TSMC | Location: ['Camas, Washington, United States']
+2026-08-12 16:59:37,557 - INFO -  [2] Title: Alternant(e) Chef de projet R&D | Org: Fournil de Pierre | Location: ['Bayeux, Normandy, France']
+2026-08-12 16:59:37,557 - INFO -  [3] Title: Process Engineer Energetic Systems | Org: TNO | Location: ['The Hague, South Holland, Netherlands']
+2026-08-12 16:59:37,557 - INFO -  [4] Title: Research and Development Intern - 2027 with Security Clearance | Org: Altamira Technologies Corporation | Location: ['Fairborn, Ohio, United States']
+2026-08-12 16:59:37,557 - INFO -  [5] Title: Process Control Systems Commissioning Engineer (OFFSHORE) | Org: Powertech | Location: ['Perth, Western Australia, Australia']
+2026-08-12 16:59:37,557 - INFO -  [6] Title: R&D Co-op (Test focus)  | Org: Highly Marelli USA, Inc. | Location: ['Farmington Hills, Michigan, United States']
+2026-08-12 16:59:37,557 - INFO -  [7] Title: Stage R&D Packaging | Org: Bauli Group | Location: ['Verona, Veneto, Italy']
+2026-08-12 16:59:37,557 - INFO -  [8] Title: Quality and Research and Development Laboratory Technician Apprentice | Org: South Yorkshire Apprenticeship Hub | Location: ['Doncaster, England, United Kingdom']
+2026-08-12 16:59:37,557 - INFO -  [9] Title: Research and Development Intern - 2027 | Org: FOTOMILL STUDIOS LIMITED | Location: ['Fairborn, Ohio, United States']
+2026-08-12 16:59:37,557 - INFO -  [10] Title: Process Engineer | Org: IAC International Automotive India Pvt. Ltd. | Location: ['Port Huron, Michigan, United States']
+2026-08-12 16:59:37,558 - INFO - =====================================
+2026-08-12 16:59:37,558 - INFO - Saved 10 jobs to session
+2026-08-12 16:59:49,730 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:59:49,730 - INFO - Generated 5 recommendations
+2026-08-12 16:59:49,734 - INFO - 127.0.0.1 - - [12/Aug/2026 16:59:49] "POST /chat HTTP/1.1" 200 -
+2026-08-12 17:01:35,454 - INFO - Session cleared, new session started
+2026-08-12 17:01:35,457 - INFO - 127.0.0.1 - - [12/Aug/2026 17:01:35] "GET / HTTP/1.1" 200 -
+2026-08-12 17:01:41,454 - INFO - User input: 'Saya mahasiswa Teknik Kimia yang ahli termodinamika. Rekomendasikan lokasi magang di Indonesia...'
+2026-08-12 17:01:41,731 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:01:44,309 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:01:44,309 - INFO - Extracted params: query='Process Engineer OR R&D OR Quality Assurance OR QA', location='Indonesia', remote=False
+2026-08-12 17:01:44,310 - INFO - Calling API with params: {'title_filter': 'Process Engineer OR R&D OR Quality Assurance OR QA', 'location_filter': 'Indonesia', 'remote': 'false', 'include_ai': 'true', 'limit': 10}
+2026-08-12 17:01:45,555 - INFO - === SEARCH QUERY RESULT FROM API ===
+2026-08-12 17:01:45,555 - INFO - Total Jobs Returned: 3
+2026-08-12 17:01:45,555 - INFO -  [1] Title: Quality Assurance Intern | Org: Gold Coin Indonesia - Aboitiz Foods | Location: ['City of Medan, North Sumatra, Indonesia']
+2026-08-12 17:01:45,555 - INFO -  [2] Title: IT QA Intern | Org: PT Bank Multiarta Sentosa Tbk (Bank MAS) | Location: ['Tangerang, Banten, Indonesia']
+2026-08-12 17:01:45,555 - INFO -  [3] Title: Quality Assurance Specialist | Org: Twirlmate | Location: ['Napan-yaur, Papua, Indonesia']
+2026-08-12 17:01:45,555 - INFO - =====================================
+2026-08-12 17:01:45,556 - INFO - Saved 3 jobs to session
+2026-08-12 17:01:50,231 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:01:50,231 - INFO - Generated 2 recommendations
+2026-08-12 17:01:50,235 - INFO - 127.0.0.1 - - [12/Aug/2026 17:01:50] "POST /chat HTTP/1.1" 200 -
+2026-08-12 17:32:08,770 - INFO - Session cleared, new session started
+2026-08-12 17:32:08,773 - INFO - 127.0.0.1 - - [12/Aug/2026 17:32:08] "GET / HTTP/1.1" 200 -
+2026-08-12 17:32:11,854 - INFO -  * Detected change in 'D:\\TA\\TA_Magang_AI\\app.py', reloading
+2026-08-12 17:32:11,928 - INFO -  * Restarting with stat
+2026-08-12 17:32:12,887 - WARNING -  * Debugger is active!
+2026-08-12 17:32:12,890 - INFO -  * Debugger PIN: 426-133-222

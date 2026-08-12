@@ -1,0 +1,377 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 414
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0 g
+42.5196850393700814 785.1970866141732586 Td
+(Laporan Rekomendasi Magang) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0 g
+42.5196850393700814 751.1813385826771992 Td
+(ANDA:) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+42.5196850393700814 734.1734645669291695 Td
+(ajarkan saya Python) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0 g
+42.5196850393700814 691.6537795275589815 Td
+(AI ASSISTANT:) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 3539
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+42.5196850393700814 785.1970866141732586 Td
+(Tentu saja! Python adalah bahasa pemrograman yang sangat populer dan mudah dipelajari. Mari kita mulai dengan) Tj
+T* (beberapa konsep dasar.) Tj
+T* (### 1. Installasi Python) Tj
+T* (Sebelum memulai, Anda perlu menginstal Python di komputer Anda. Anda dapat mengunjungi situs resmi Python) Tj
+T* (\(https://www.python.org/downloads/\) untuk mendapatkan versi terbaru yang sesuai dengan sistem operasi Anda.) Tj
+T* (### 2. Memulai Dengan Python) Tj
+T* (Untuk memulainya, buka terminal atau IDE favorit Anda dan ketikkan `python` atau `python3` untuk menjalankan) Tj
+T* (interpretor Python secara langsung.) Tj
+T* (```python) Tj
+T* (# Contoh: Menampilkan pesan "Hello, World!") Tj
+T* (print\("Hello, World!"\)) Tj
+T* (```) Tj
+T* (### 3. Variabel dan Tipe Data Dasar) Tj
+T* (Python mendukung tiga jenis variabel dasar: string, integer, dan float.) Tj
+T* (```python) Tj
+T* (# String) Tj
+T* (nama = "Andi") Tj
+T* (print\(nama\)) Tj
+T* (# Integer) Tj
+T* (umur = 25) Tj
+T* (print\(umur\)) Tj
+T* (# Float) Tj
+T* (tinggi = 170.5) Tj
+T* (print\(tinggi\)) Tj
+T* (```) Tj
+T* (### 4. Operator Aritmatika) Tj
+T* (Berikut adalah beberapa operator aritmatika dasar:) Tj
+T* (```python) Tj
+T* (a = 10) Tj
+T* (b = 3) Tj
+T* (print\(a + b\)  # Penjumlahan: 13) Tj
+T* (print\(a - b\)  # Pengurangan: 7) Tj
+T* (print\(a * b\)  # Perkalian: 30) Tj
+T* (print\(a / b\)  # Pembagian: 3.333...) Tj
+T* (print\(a // b\) # Pembagian bulat: 3) Tj
+T* (print\(a % b\)  # Modulo \(Sisa bagi\): 1) Tj
+T* (```) Tj
+T* (### 5. Kontrol Struktur: If, Elif, Else) Tj
+T* (Untuk membuat logika berbasis kondisi:) Tj
+T* (```python) Tj
+T* (umur = 20) Tj
+T* (if umur < 18:) Tj
+T* (    print\("Anda masih remaja."\)) Tj
+T* (elif umur == 18:) Tj
+T* (    print\("Selamat menikmati perubahan status Anda!"\)) Tj
+T* (else:) Tj
+T* (    print\("Anda dewasa."\)) Tj
+T* (```) Tj
+T* (### 6. Looping: For dan While) Tj
+T* (Untuk melakukan operasi yang berulang:) Tj
+T* (```python) Tj
+T* (# Using for loop) Tj
+T* (for i in range\(5\):) Tj
+T* (    print\(i\)) Tj
+T* (# Using while loop) Tj
+T* (count = 0) Tj
+T* (while count < 5:) Tj
+T* (    print\(count\)) Tj
+T* (    count += 1) Tj
+T* (```) Tj
+T* (### 7. Fungsi) Tj
+T* (Fungsi memungkinkan Anda untuk mengorganisir kode dan membuat program yang lebih mudah dipahami:) Tj
+T* (```python) Tj
+T* (def hello\(name\):) Tj
+T* (    return f"Hello, {name}") Tj
+T* (print\(hello\("Andi"\)\)) Tj
+T* (```) Tj
+T* (### 8. Daftar \(List\)) Tj
+T* (Daftar adalah struktur data yang dapat berisi elemen-elemen dengan tipe data yang berbeda:) Tj
+T* (```python) Tj
+T* (daftar_belanja = ["apel", "jeruk", "pisang"]) Tj
+T* (for barang in daftar_belanja:) Tj
+T* (    print\(barang\)) Tj
+T* (```) Tj
+T* (### 9. Dictionary) Tj
+T* (Dictionary adalah kumpulan key-value pairs:) Tj
+T* (```python) Tj
+T* (buah = {"apel": 2, "jeruk": 3, "pisang": 4}) Tj
+T* (print\(buah["apel"]\)) Tj
+T* (```) Tj
+T* (### 10. Modul dan Pustaka) Tj
+T* (Python memiliki banyak pustaka bawaan yang dapat digunakan untuk menambahkan fungsionalitas ke aplikasi) Tj
+T* (Anda.) Tj
+T* (```python) Tj
+T* (import random) Tj
+T* (random_number = random.randint\(1, 10\)) Tj
+T* (print\(random_number\)) Tj
+T* (```) Tj
+T* (Sekarang setelah kita telah mencakup konsep dasar, coba tulis beberapa kode sederhana di editor Python dan) Tj
+T* (perhatikan bagaimana ia bekerja. Jika Anda ingin mempelajari lebih lanjut tentang fitur-fitur tertentu atau memiliki) Tj
+T* (pertanyaan khusus, jangan ragu untuk bertanya!) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 2.5.1)
+/CreationDate (D:20260619111016+07'00')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000004345 00000 n 
+0000006170 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000000617 00000 n 
+0000000754 00000 n 
+0000004408 00000 n 
+0000004533 00000 n 
+0000004663 00000 n 
+0000004796 00000 n 
+0000004934 00000 n 
+0000005058 00000 n 
+0000005187 00000 n 
+0000005319 00000 n 
+0000005455 00000 n 
+0000005583 00000 n 
+0000005710 00000 n 
+0000005839 00000 n 
+0000005972 00000 n 
+0000006074 00000 n 
+0000006420 00000 n 
+0000006506 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <C157FD1F70DA0E702716CE002BC568B3> <C157FD1F70DA0E702716CE002BC568B3> ]
+>>
+startxref
+6610
+%%EOF

@@ -182,7 +182,6 @@ def call_api(params):
             data = r.json()
             jobs = data if isinstance(data, list) else data.get('data', [])
             
-            # ==================== MODIFIKASI: LOGGING HASIL PENCARIAN API ====================
             logger.info("=== SEARCH QUERY RESULT FROM API ===")
             logger.info(f"Total Jobs Returned: {len(jobs)}")
             if jobs:
@@ -191,7 +190,6 @@ def call_api(params):
             else:
                 logger.warning("Tidak ada lowongan yang cocok dari API.")
             logger.info("=====================================")
-            # =================================================================================
             
             return jobs
         else:
